@@ -1,0 +1,8 @@
+{
+  "name": "red-swarm-plus-2",
+  "displayName": "Red Swarm +2",
+  "author": "AI",
+  "description": "Каждый появившийся юнит команды Crux создаёт ещё 2 дополнительных врага.",
+  "version": "1.1",
+  "minGameVersion": "160"
+}
